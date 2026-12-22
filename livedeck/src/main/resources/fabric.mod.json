@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "livedeck",
+  "version": "${version}",
+  "name": "LiveDeck",
+  "description": "Panel TikTok LIVE di dalam game: chat, top like, request lagu, dan pemutar musik.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.livedeck.LiveDeck"] },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
